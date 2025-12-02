@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 
-const API_URL = "http://localhost:3500/contact";
+// const API_URL = "http://localhost:3500/contact";
+const API_URL = "http://server.bouncyboxstudio.in/contact";
 
 const initialForm = {
   name: "",
